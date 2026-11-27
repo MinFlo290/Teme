@@ -1,0 +1,19 @@
+citeste n
+daca n = 0 atunci
+    scrie "FARA DATE"
+altfel
+    s <- 0
+    maxim <- -infinit   // sau citesti v[1] separat si pornesti de la i <- 2
+    alerta <- fals
+
+    pentru i <- 1, n executa
+        citeste v[i]
+        s <- s + v[i]
+        daca v[i] > maxim atunci maxim <- v[i]
+        daca v[i] > 30 atunci alerta <- adevarat
+    sfarsit pentru
+
+    scrie s / n
+    scrie maxim
+    daca alerta atunci scrie "ALERTA" altfel scrie "FARA ALERTA"
+sfarsit daca

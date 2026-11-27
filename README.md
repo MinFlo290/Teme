@@ -1,1 +1,1 @@
-# Teme
+# Temele pentru elemente introductive
